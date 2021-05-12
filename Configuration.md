@@ -1,0 +1,53 @@
+### Configuration
+
+***
+
+You can view the configuration [here](https://github.com/therealdamt/SoupPvP/blob/master/src/main/resources/config.yml) or you can check it out down below!
+
+```yml
+  
+mongo:
+  host: "localhost"
+  port: 27017
+  auth:
+    enabled: false
+    database: "admin"
+    username: ""
+    password: ""
+
+settings:
+  announce-auto-save: true
+  mongo: false
+  use-placeholder-api: true
+  health-increase: 4.00 #2 health = 1 heart
+  kill-reward: 100
+  death-loss: 100
+
+messages:
+  death-message: "&a{player} &7has been slaughtered by &a{killer} &7using &a{reason}"
+
+scoreboard:
+  title: "&a&lSoupPvP &7(Map 1)"
+  normal:
+    - "&7&m----------------------------"
+    - "&aPlayer Name&f:&7 {player}"
+    - " "
+    - "&aKills&f: &7{kills}"
+    - "&aDeaths&f: &7{deaths}"
+    - "&aCoins&f: &7{coins}"
+    - "&aSoups Used&f: &7{used}"
+    - " "
+    - "&7&odamt.xyz"
+    - "&7&m----------------------------"
+  in-combat:
+    - "&7&m----------------------------"
+    - "&aPlayer Name&f:&7 {player}"
+    - " "
+    - "&aCombat&f: &7{time}s"
+    - "&aKills&f: &7{kills}"
+    - "&aCoins&f: &7{coins}"
+    - "&aSoups Used&f: &7{used}"
+    - " "
+    - "&7&odamt.xyz"
+    - "&7&m----------------------------"
+```
