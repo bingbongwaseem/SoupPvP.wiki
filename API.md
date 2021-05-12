@@ -6,8 +6,8 @@ So, the API of this plugin is pretty easy to use and it's very easy to import in
 
 ### Importing Into maven
 
-* Create a dependency folder inside of your project.
-* Insert the JAR of the plugin into your dependency's folder.
+* Create a ``libs`` folder inside of your project.
+* Insert the JAR of the plugin into your ``libs`` folder.
 * Inside of the poem.xml insert the following:
 
 ```xml
