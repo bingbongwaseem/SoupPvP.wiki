@@ -26,7 +26,7 @@ So, the API of this plugin is pretty easy to use and it's very easy to import in
 
 ### Using the API
 
-**Custom Events**
+### Custom Events
 Inside of the API there are custom events of which can be used. These custom events help you to customize and even use the plugin to it's max. The list of custom events are:
 
 * ``CoinGainEvent`` - Applies whenever a player gains coins from kills.
@@ -36,7 +36,7 @@ Inside of the API there are custom events of which can be used. These custom eve
 
 These custom events have their own configurability. You can use them wisely, if you'd like to see more on their usage, click [here](https://github.com/therealdamt/SoupPvP/blob/master/src/test/java/xyz/damt/APIExample.java).
 
-**Main API Usage**
+### Main API Usage
 There is also a main api to use inside of this plugin. You can access this API by using ``SoupAPI api = JavaPlugin.getPlugin(Soup.class).getSoupAPI();`` to get the api. The api has the following methods:
 
 * ``getKills(UUID uuid)`` - Returns kills of the specified uuid.
