@@ -7,4 +7,4 @@ Inside of this Wiki, you can learn about the Permission(s), PlaceHolder(s) and t
 
 * Permission(s)
 * [PlaceHolder(s)](https://github.com/therealdamt/SoupPvP/wiki/PlaceHolder(s))
-* API(s)
+* [API](https://github.com/therealdamt/SoupPvP/wiki/API)
